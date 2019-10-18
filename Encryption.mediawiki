@@ -1,5 +1,0 @@
-AES Librarys
-
-[tiny-AES-c](https://github.com/kokke/tiny-AES-c)
-
-SSL/TLS Librarys
